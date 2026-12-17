@@ -39,13 +39,6 @@ streamlit run app.py
 ```
 
 Python 3.10 or newer is recommended.
-
-## Deploy on Streamlit Community Cloud
-
-1. This repository is already public on GitHub.
-2. Go to https://share.streamlit.io and sign in with GitHub.
-3. Choose **New app**, select this repository, set the main file to `app.py`, then **Deploy**.
-
 ## Project structure
 
 ```
